@@ -1,5 +1,10 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Project Note
+The Riot Games API updated its backend structure in 2025, which deprecated several 
+endpoints used in this course project. As a result, the deployed demo is currently 
+non-functional, but the application code remains fully valid with pre-update API versions.
+
 ## Getting Started
 
 First, run the development server:
