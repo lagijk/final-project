@@ -1,5 +1,5 @@
 // File: app/components/MatchHistory.tsx
-// Author: Alex Chen (achen119@bu.edu), 4/18/2025
+// Author: Alex Chen (achen119@bu.edu), 4/18/2025, (updated 4/24/2026)
 // Description: The component that allows users to search their match history based on username and tag.
 
 "use client";
@@ -111,7 +111,7 @@ export default function MatchHistory({summonerName}: MatchHistoryProps) {
                         <Card sx={{width: "100%", backgroundColor: m.win ? "#e3f2fd" : "#ffebee", display: "flex", alignItems: "center", justifyContent: "space-between", p: 2, minHeight: 72,}}>
                             <Stack direction="row" spacing={2} alignItems="center" sx={{ml: 1}}>
                                 {/*shows the champion's avator played by the user using the public data dragon api */}
-                                <Avatar src={`https://ddragon.leagueoflegends.com/cdn/15.8.1/img/champion/${m.player?.championName}.png`} alt={m.player?.championName}
+                                <Avatar src={`https://ddragon.leagueoflegends.com/cdn/16.8.1/img/champion/${m.player?.championName}.png`} alt={m.player?.championName}
                                         sx={{width: 48, height: 48}}
                                 />
                                 <Box>
@@ -147,7 +147,7 @@ export default function MatchHistory({summonerName}: MatchHistoryProps) {
                                             >
                                                 <Stack direction="row" spacing={2} alignItems="center">
                                                     {/*fetch champion avator played by each user from public data dragon api */}
-                                                    <Avatar src={`https://ddragon.leagueoflegends.com/cdn/15.8.1/img/champion/${p.championName}.png`} alt={p.championName}
+                                                    <Avatar src={`https://ddragon.leagueoflegends.com/cdn/16.8.1/img/champion/${p.championName}.png`} alt={p.championName}
                                                         sx={{ width: 40, height: 40 }}
                                                     />
                                                     <Box>
@@ -172,7 +172,7 @@ export default function MatchHistory({summonerName}: MatchHistoryProps) {
                                                     {p.item.map((itemId, itemIdx) =>
                                                         itemId > 0 ? (
                                                             <Tooltip title={`Item ${itemId}`} key={itemIdx}>
-                                                                <img src={`https://ddragon.leagueoflegends.com/cdn/15.8.1/img/item/${itemId}.png`} alt={`item ${itemId}`}
+                                                                <img src={`https://ddragon.leagueoflegends.com/cdn/16.8.1/img/item/${itemId}.png`} alt={`item ${itemId}`}
                                                                      width={24}
                                                                      height={24}
                                                                      style={{ borderRadius: 4 }}

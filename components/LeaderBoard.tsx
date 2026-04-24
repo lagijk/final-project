@@ -1,5 +1,5 @@
 // File: app/components/LeaderBoard.tsx
-// Author: Yutong Qin (yutongq@bu.edu) 4/26/2025, (updated) 4/28/2025
+// Author: Yutong Qin (yutongq@bu.edu) 4/26/2025, (updated) 4/28/2025, (updated 4/24/2026 by Alex Chen)
 // Description: Holds for the leaderboard page to display top players of two queues, and shows details only during hover
 
 "use client";
@@ -197,7 +197,6 @@ export default function LeaderBoard({ leaderboardId }: LeaderBoardProps) {
                                 </Box>
                             ) : hoveredPlayer[index] ? (
                                 <ProfileLeaderboard
-                                    summonerId={hoveredPlayer[index]!.player.summonerId}
                                     puuid={hoveredPlayer[index]!.player.puuid}
                                     leaguePoints={hoveredPlayer[index]!.player.leaguePoints}
                                     wins={hoveredPlayer[index]!.player.wins}
