@@ -1,5 +1,5 @@
 // File: app/components/ProfileLeaderboard.tsx
-// Author: Yutong Qin (yutongq@bu.edu) 4/27/2025
+// Author: Yutong Qin (yutongq@bu.edu) 4/27/2025, (updated 4/24/2026 by Alex Chen)
 // Description: Handles for the formatting of each top player's details information
 
 "use client";
@@ -9,7 +9,6 @@ import { Box, Typography, Avatar, Stack } from "@mui/material";
 
 // type for each top player's displayed or required information returned from API fetching
 type ProfileLBProps = {
-  summonerId: string;
   puuid: string;
   leaguePoints: number;
   wins: number;
@@ -22,7 +21,6 @@ type ProfileLBProps = {
 };
 
 export default function ProfileLeaderboard({
-  summonerId,
   leaguePoints,
   wins,
   losses,
@@ -44,7 +42,7 @@ export default function ProfileLeaderboard({
   // if no data matched, shows the slice of the first 8 character in their summonerId
   const displayName = gameName && tagLine
     ? `${gameName}#${tagLine}`
-    : `${summonerId.slice(0, 8)}...`;
+    : "unknown player";
 
   useEffect(() => {
     if (!lastChampionName) return;
@@ -106,7 +104,7 @@ export default function ProfileLeaderboard({
             {displayName}
           </Typography>
           <Typography variant="body2" fontWeight="bold">
-            {summonerId.slice(0, 8)}...
+            Rank #{lbRank}
           </Typography>
         </Box>
       </Stack>
